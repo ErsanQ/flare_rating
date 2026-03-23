@@ -1,9 +1,8 @@
 name: flare_rating
 description: >-
-  A beautiful animated star rating widget for Flutter featuring wave fill
-  animation and particle burst effects. Supports interactive and read-only
-  modes, half-star ratings, haptic feedback, and full customisation.
-version: 0.0.1
+  Animated star rating widget for Flutter with wave fill and particle burst
+  effects. Supports half-star, haptics, and read-only mode.
+version: 0.0.2
 homepage: https://github.com/ErsanQ/flare_rating
 
 environment:
