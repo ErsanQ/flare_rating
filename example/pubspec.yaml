@@ -1,0 +1,17 @@
+name: flare_rating_example
+description: Example app for the flare_rating package.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.10.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flare_rating:
+    path: ../
+
+flutter:
+  uses-material-design: true
